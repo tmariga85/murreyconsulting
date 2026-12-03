@@ -109,7 +109,7 @@
     {
       id: 'contact',
       kw: ['contact', 'phone', 'call', 'email', 'address', 'location', 'where are you', 'office', 'speak to', 'human', 'hours', 'reach you'],
-      a: "You can reach us at:\n📧 t@murreyconsulting.co.za\n📞 +27 81 357 4817\n📍 27A 1st Street, Abbotsford, Johannesburg, 2192, Gauteng\n\nOr drop your details in the contact form below and we'll come back to you."
+      a: "You can reach us at:\n📧 t@murreyconsulting.co.za\n📞 +27 83 727 3242\n📍 27A 1st Street, Abbotsford, Johannesburg, 2192, Gauteng\n\nOr drop your details in the contact form below and we'll come back to you."
     },
     {
       id: 'thanks',
@@ -119,7 +119,7 @@
     {
       id: 'bye',
       kw: ['bye', 'goodbye', 'see you', 'that is all', 'no thanks', 'nothing else'],
-      a: "Thanks for chatting! When you're ready, reach us at t@murreyconsulting.co.za or +27 81 357 4817. Have a great day. 👋"
+      a: "Thanks for chatting! When you're ready, reach us at t@murreyconsulting.co.za or +27 83 727 3242. Have a great day. 👋"
     }
   ];
 
@@ -131,7 +131,7 @@
     'How do I register a company?'
   ];
 
-  const FALLBACK = "Good question — that one's best answered for your specific situation. You can reach our team at t@murreyconsulting.co.za or +27 81 357 4817, or use the contact form below. In the meantime, try asking about tax returns, VAT, PAYE, provisional tax, CIPC or company registration.";
+  const FALLBACK = "Good question — that one's best answered for your specific situation. You can reach our team at t@murreyconsulting.co.za or +27 83 727 3242, or use the contact form below. In the meantime, try asking about tax returns, VAT, PAYE, provisional tax, CIPC or company registration.";
 
   function norm(s) {
     return ' ' + s.toLowerCase().replace(/[^\w\s]/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
